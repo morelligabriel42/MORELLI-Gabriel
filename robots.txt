@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://morelligabriel42.github.io/MORELLI-Gabriel/sitemap.xml
