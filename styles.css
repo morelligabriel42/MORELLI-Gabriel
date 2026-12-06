@@ -39,7 +39,7 @@ img {
 .brand {
   font-weight:900;
   text-decoration:none}
-.mark {
+ .mark {
   display:inline-grid;
   place-items:center;
   width:34px;
@@ -70,7 +70,8 @@ main {
   letter-spacing:.14em;
   font-size:.75rem;
   font-weight:bold;
-  color:#6d6a73}
+  color:#6d6a73;
+  background-color:transparent}
 h1 {
   font-size:clamp(42px,8vw,88px);
   line-height:.98;
@@ -86,6 +87,7 @@ h3 {
 .lead {
   max-width:680px;
   color:#55515c;
+  background-color:transparent;
   font-size:1.18rem}
 .rainbow {
   height:8px;
@@ -181,16 +183,18 @@ footer {
   display:grid;
   grid-template-columns:2fr 1fr 1fr;
   gap:24px}
-.footgrid li {
+ .footgrid li {
   margin:5px 0;
-  color:#55515c}
+  color:#55515c;
+  background-color:transparent}
 .footgrid ul {
   list-style:none;
   padding:0}
-.fine {
+ .fine {
   border-top:1px solid #e9e6ed;
   padding-top:16px;
   color:#6d6a73;
+  background-color:transparent;
   font-size:.88rem}
 @media(max-width:780px) {
   .cards {
@@ -201,7 +205,6 @@ footer {
   grid-template-columns:1fr 1fr}
 .footgrid>div:first-child {
   grid-column:1/-1}
-  background-color:transparent
 }
 @media(max-width:560px) {
   .headin {
