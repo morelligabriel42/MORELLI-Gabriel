@@ -33,7 +33,7 @@ img {
  .headin {
   min-height:74px;
   display:flex;
-  align-items:var(--headin-align,center);
+  align-items:center;
   justify-content:space-between;
   gap:12px}
 .brand {
@@ -64,7 +64,7 @@ nav a:hover,nav a[aria-current=page] {
 main {
   min-height:60vh}
 .hero {
-  padding:var(--hero-padding,80px 0 42px)}
+  padding:clamp(48px,8vw,80px) 0 42px}
 .eyebrow {
   text-transform:uppercase;
   letter-spacing:.14em;
@@ -111,7 +111,7 @@ h3 {
   border:2px solid #191820}
 .cards {
   display:grid;
-  grid-template-columns:var(--cards-columns,repeat(3,minmax(0,1fr)));
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));
   gap:18px;
   padding:24px 0 64px}
 .card {
@@ -122,7 +122,7 @@ h3 {
  .card img {
   color:#191820;
   width:100%;
-  height:var(--card-image-height,280px);
+  height:clamp(270px,25vw,280px);
   object-fit:cover;
   background:#f5f4f6}
 .body {
@@ -133,7 +133,7 @@ h3 {
   margin-bottom:8px}
 .feature {
   display:grid;
-  grid-template-columns:var(--feature-columns,1fr 1fr);
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));
   gap:30px;
   align-items:center;
   border:1px solid #e9e6ed;
@@ -141,7 +141,7 @@ h3 {
   padding:18px;
   margin:20px 0 40px}
  .feature img {
-  height:var(--feature-image-height,430px);
+  height:clamp(300px,43vw,430px);
   width:100%;
   object-fit:cover;
   border-radius:16px}
@@ -155,14 +155,14 @@ h3 {
   margin-bottom:50px}
  .fields {
   display:grid;
-  grid-template-columns:var(--fields-columns,1fr 1fr);
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));
   gap:16px}
 .field {
   display:grid;
   gap:6px;
   margin-bottom:12px}
 .full {
-  grid-column:var(--full-grid-column,1/-1)}
+  grid-column:1/-1}
 input,select,textarea {
   width:100%;
   padding:12px;
@@ -182,7 +182,7 @@ footer {
   margin-top:30px}
  .footgrid {
   display:grid;
-  grid-template-columns:var(--footgrid-columns,2fr 1fr 1fr);
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));
   gap:24px}
  .footgrid li {
   margin:5px 0;
@@ -197,43 +197,20 @@ footer {
   color:#6d6a73;
   background-color:transparent;
   font-size:.88rem}
-@media(max-width:780px) {
-   .cards {
-  --cards-columns:repeat(2,1fr)}
- .feature {
-  --feature-columns:1fr}
- .footgrid {
-  --footgrid-columns:1fr 1fr}
- .footgrid>div:first-child {
-  --foot-first-column:1/-1}
-}
 @media(max-width:560px) {
   .headin {
-  --headin-align:flex-start;
   flex-direction:column;
   padding:10px 0}
+  .headin>* {
+  align-self:flex-start}
 .head nav {
   width:100%;
   justify-content:space-between}
 .head nav a {
   padding:6px;
   font-size:.83rem}
- .cards {
-  --cards-columns:1fr}
- .card img {
-  --card-image-height:270px}
- .hero {
-  --hero-padding:48px 0 42px}
- .fields {
-  --fields-columns:1fr}
- .full {
-  --full-grid-column:auto}
- .footgrid {
-  --footgrid-columns:1fr}
- .footgrid>div:first-child {
-  --foot-first-column:auto}
- .feature img {
-  --feature-image-height:300px}
+
+
 }
 @media(prefers-reduced-motion:reduce) {
   html {
