@@ -10,5 +10,5 @@ Site vitrine en HTML5 et CSS3, sans JavaScript.
 
 Le site est responsive et utilise les images et informations fournies pour le projet. La galerie et son adresse à Nice sont fictives.
 
-## Publication
-Le site est prêt pour GitHub Pages. Choisir la branche `main` et la racine (`/`) dans les réglages Pages du dépôt.
+## Publication GitHub Pages
+Dans les réglages du dépôt, ouvrir **Pages** et choisir **GitHub Actions** comme source. Le workflow `.github/workflows/pages.yml` déploiera ensuite le site à chaque commit sur `main`.
