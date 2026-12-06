@@ -37,8 +37,19 @@ img {
   justify-content:space-between;
   gap:12px}
 .brand {
+  display:flex;
+  align-items:center;
+  gap:8px;
   font-weight:900;
   text-decoration:none}
+.brand-logo {
+  display:block;
+  width:44px;
+  height:44px;
+  object-fit:contain;
+  flex:0 0 auto;
+  border-radius:50%;
+  background:#fff}
  .mark {
   display:inline-grid;
   place-items:center;
@@ -216,4 +227,3 @@ footer {
   html {
   scroll-behavior:auto}
 }
-
