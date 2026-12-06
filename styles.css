@@ -6,7 +6,8 @@ body {
   background:#fff;
   font:16px/1.6 Arial,sans-serif}
 a {
-  color:inherit}
+  color:inherit;
+  background-color:transparent}
 img {
   display:block;
   max-width:100%}
@@ -19,11 +20,13 @@ img {
 .skip:focus {
   left:10px;
   top:10px;
+  color:#191820;
   background:white;
   padding:10px;
   z-index:5}
 .head {
   position:sticky;
+  color:inherit;
   top:0;
   background:#fffc;
   border-bottom:1px solid #e9e6ed}
@@ -43,6 +46,7 @@ img {
   height:34px;
   border-radius:50%;
   color:#fff;
+  background-color:#191820;
   background:conic-gradient(#ff4b9b,#ff8a45,#ffd439,#43c99a,#36b9ed,#8b63e6,#ff4b9b)}
 nav {
   display:flex;
@@ -55,6 +59,7 @@ nav a {
   padding:8px 12px;
   border-radius:30px}
 nav a:hover,nav a[aria-current=page] {
+  color:inherit;
   background:#f3eefb}
 main {
   min-height:60vh}
@@ -112,7 +117,8 @@ h3 {
   border-radius:20px;
   overflow:hidden;
   box-shadow:0 12px 35px #20162f12}
-.card img {
+ .card img {
+  color:#191820;
   width:100%;
   height:280px;
   object-fit:cover;
@@ -166,6 +172,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   outline:3px solid #36b9ed;
   outline-offset:3px}
 footer {
+  color:inherit;
   background:#faf9fb;
   border-top:1px solid #e9e6ed;
   padding:34px 0;
@@ -194,6 +201,7 @@ footer {
   grid-template-columns:1fr 1fr}
 .footgrid>div:first-child {
   grid-column:1/-1}
+  background-color:transparent
 }
 @media(max-width:560px) {
   .headin {
